@@ -116,7 +116,7 @@
     {
       "name": "preserve-session",
       "description": "Preserves Claude Code session history across project directory renames, moves, and copies by assigning each project a path-independent UUID",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "author": {
         "name": "won",
         "email": "wonbywondev@gmail.com"
